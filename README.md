@@ -1,7 +1,7 @@
-<div align="center">
-  <img src="assets/mark.svg?v=7" alt="OpenCode" width="220" />
+﻿<div align="center">
+  <img src="assets/mark.svg?v=9" alt="OpenCode" width="220" />
   <h1>FocusCode for Linux</h1>
-  <p>Portable OpenCode CLI package for Linux x86_64 — with auto-heal, <code>/usage-reset</code>, and WARP/Tor rotation fallback.</p>
+  <p>Portable OpenCode CLI package for Linux x86_64 â€” with auto-heal, <code>/usage-reset</code>, and WARP/Tor rotation fallback.</p>
 
   <p>
     <a href="https://github.com/DERYK-RYLOY/focuscode-linux/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/DERYK-RYLOY/focuscode-linux?display_name=tag&style=flat-square&label=release&color=00C896&labelColor=111111" /></a>
@@ -11,13 +11,13 @@
 
   <p>
     <a href="https://github.com/DERYK-RYLOY/focuscode-linux/releases/latest">Download</a>
-    &nbsp;&nbsp;·&nbsp;&nbsp;
+    &nbsp;&nbsp;Â·&nbsp;&nbsp;
     <a href="#install">Install</a>
-    &nbsp;&nbsp;·&nbsp;&nbsp;
+    &nbsp;&nbsp;Â·&nbsp;&nbsp;
     <a href="#usage">Usage</a>
-    &nbsp;&nbsp;·&nbsp;&nbsp;
+    &nbsp;&nbsp;Â·&nbsp;&nbsp;
     <a href="#auto-heal">Auto-heal</a>
-    &nbsp;&nbsp;·&nbsp;&nbsp;
+    &nbsp;&nbsp;Â·&nbsp;&nbsp;
     <a href="#rotation">Rotation</a>
   </p>
 </div>
@@ -28,7 +28,7 @@
 
 A ready-to-run FocusCode package for **Linux x86_64**. It bundles the OpenCode CLI runtime and adds a launcher, installer, automatic recovery, and a network-rotation fallback for free-usage limits.
 
-- Bundled OpenCode CLI runtime (**v2.2.5**) — no npm/network install needed
+- Bundled OpenCode CLI runtime (**v2.2.5**) â€” no npm/network install needed
 - `focuscode` / `fc` launcher
 - `focuscode-reset` rotation helper
 - `focuscode-autoheal` background watcher + systemd user service
@@ -144,7 +144,7 @@ sudo bash uninstall.sh --purge   # also removes user config/session data
 ---
 
 <div align="center">
-  <img src="assets/icon.svg?v=7" alt="OpenCode mark" width="72" />
+  <img src="assets/icon.svg?v=9" alt="OpenCode mark" width="72" />
   <br />
-  <sub>Linux x86_64 · v1.1.0 · bundled OpenCode CLI v2.2.5</sub>
+  <sub>Linux x86_64 Â· v1.1.0 Â· bundled OpenCode CLI v2.2.5</sub>
 </div>
