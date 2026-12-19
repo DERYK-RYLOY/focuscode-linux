@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="OpenCode" width="220" />
+  <img src="assets/banner.svg?v=3" alt="OpenCode" width="220" />
   <h1>FocusCode for Linux</h1>
   <p>Portable OpenCode CLI package for Linux x86_64 — with auto-heal, <code>/usage-reset</code>, and WARP/Tor rotation fallback.</p>
 
@@ -144,7 +144,7 @@ sudo bash uninstall.sh --purge   # also removes user config/session data
 ---
 
 <div align="center">
-  <img src="assets/logo.svg" alt="OpenCode mark" width="72" />
+  <img src="assets/logo.svg?v=3" alt="OpenCode mark" width="72" />
   <br />
   <sub>Linux x86_64 · v1.1.0 · bundled OpenCode CLI v2.2.5</sub>
 </div>
