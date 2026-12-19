@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="440" viewBox="0 0 360 440" role="img" aria-label="OpenCode">
+  <defs>
+    <linearGradient id="frameGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3D7577"/>
+      <stop offset="55%" stop-color="#355F52"/>
+      <stop offset="100%" stop-color="#4A4B1F"/>
+    </linearGradient>
+
+    <linearGradient id="innerGrad" x1="0%" y1="0%" x2="40%" y2="100%">
+      <stop offset="0%" stop-color="#F6B23A"/>
+      <stop offset="100%" stop-color="#E06A12"/>
+    </linearGradient>
+
+    <linearGradient id="shine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="44%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFF6DF" stop-opacity="0.35"/>
+      <stop offset="56%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="edge" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#BDBEBF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#BDBEBF" stop-opacity="0.05"/>
+    </linearGradient>
+
+    <!-- soft shape-following glow -->
+    <filter id="glow" x="-20%" y="-15%" width="140%" height="130%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="0" stdDeviation="10" flood-color="#3D7577" flood-opacity="0.35"/>
+      <feDropShadow dx="0" dy="0" stdDeviation="22" flood-color="#F69E09" flood-opacity="0.18"/>
+    </filter>
+
+    <filter id="innerShadow" x="-5%" y="-5%" width="110%" height="120%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#540101" flood-opacity="0.18"/>
+    </filter>
+
+    <!-- original OpenCode mark geometry -->
+    <clipPath id="frameClip">
+      <path fill-rule="evenodd" clip-rule="evenodd" d="M240 0H0V300H240V0ZM180 60H60V240H180V60Z"/>
+    </clipPath>
+    <clipPath id="innerClip">
+      <path d="M180 240H60V120H180V240Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- transparent canvas. official OpenCode mark only. -->
+  <g transform="translate(60,70)">
+    <!-- subtle glow (shape-following) -->
+    <g filter="url(#glow)">
+      <path d="M180 60H60V240H180V60ZM240 300H0V0H240V300Z" fill="url(#frameGrad)"/>
+    </g>
+
+    <!-- frame -->
+    <g clip-path="url(#frameClip)">
+      <rect x="0" y="0" width="240" height="300" fill="url(#frameGrad)"/>
+      <!-- subtle top highlight -->
+      <rect x="0" y="0" width="240" height="300" fill="url(#edge)" opacity="0.18"/>
+      <!-- calm shine sweep -->
+      <g style="mix-blend-mode:screen" opacity="0.55">
+        <rect x="-260" y="0" width="260" height="300" fill="url(#shine)">
+          <animate attributeName="x" values="-280;280" dur="4.5s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+    </g>
+
+    <!-- inner block -->
+    <g clip-path="url(#innerClip)">
+      <rect x="60" y="120" width="120" height="120" fill="url(#innerGrad)"/>
+      <!-- soft depth -->
+      <rect x="60" y="120" width="120" height="26" fill="#FFFFFF" opacity="0.10"/>
+      <g style="mix-blend-mode:screen" opacity="0.35">
+        <rect x="-260" y="120" width="260" height="120" fill="url(#shine)">
+          <animate attributeName="x" values="-280;280" dur="4.5s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+    </g>
+
+    <!-- crisp inner edge -->
+    <path d="M60.75 60.75H179.25V239.25H60.75V60.75Z" fill="none" stroke="#BDBEBF" stroke-opacity="0.18" stroke-width="1.5"/>
+    <line x1="60" y1="120.5" x2="180" y2="120.5" stroke="#FFF6DF" stroke-opacity="0.25" stroke-width="1"/>
+  </g>
+</svg>
