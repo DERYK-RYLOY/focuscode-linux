@@ -1,202 +1,131 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="FocusCode for Linux banner">
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="FocusCode for Linux">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#07111F"/>
-      <stop offset="45%" stop-color="#0B1A2B"/>
-      <stop offset="100%" stop-color="#07131A"/>
+    <linearGradient id="holo" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F5A0">
+        <animate attributeName="stop-color" values="#00F5A0;#00D9F5;#7C5CFF;#FF5CC8;#00F5A0" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="35%" stop-color="#00D9F5">
+        <animate attributeName="stop-color" values="#00D9F5;#7C5CFF;#FF5CC8;#00F5A0;#00D9F5" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="65%" stop-color="#7C5CFF">
+        <animate attributeName="stop-color" values="#7C5CFF;#FF5CC8;#00F5A0;#00D9F5;#7C5CFF" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#FF7AD9">
+        <animate attributeName="stop-color" values="#FF7AD9;#00F5A0;#00D9F5;#7C5CFF;#FF7AD9" dur="6s" repeatCount="indefinite"/>
+      </stop>
     </linearGradient>
-    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="holo2" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#A7FFEB" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#7C5CFF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#00D9F5" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="micro" x="0" y="0" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
+      <line x1="3" y1="0" x2="3" y2="6" stroke="#000000" stroke-opacity="0.10" stroke-width="0.8"/>
+    </pattern>
+    <pattern id="dots" x="0" y="0" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.7" fill="#FFFFFF" fill-opacity="0.10"/>
+    </pattern>
+    <filter id="grain" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.18 0" result="softNoise"/>
+      <feBlend in="SourceGraphic" in2="softNoise" mode="overlay"/>
+    </filter>
+    <filter id="glow" x="-20%" y="-15%" width="140%" height="130%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="18" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="frameClip">
+      <path fill-rule="evenodd" clip-rule="evenodd" d="M240 0H0V300H240V0ZM180 60H60V240H180V60Z"/>
+    </clipPath>
+    <clipPath id="innerClip">
+      <path d="M180 240H60V120H180V240Z"/>
+    </clipPath>
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F5FFFC"/>
+      <stop offset="100%" stop-color="#D7FFF2"/>
+    </linearGradient>
+    <linearGradient id="accentText" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#00F5A0"/>
       <stop offset="50%" stop-color="#00D9F5"/>
-      <stop offset="100%" stop-color="#4D8DFF"/>
-    </linearGradient>
-    <linearGradient id="accent2" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#7CFFE0"/>
-      <stop offset="100%" stop-color="#00A3FF"/>
-    </linearGradient>
-    <radialGradient id="glowL" cx="22%" cy="50%" r="35%">
-      <stop offset="0%" stop-color="#00F5A0" stop-opacity="0.30"/>
-      <stop offset="100%" stop-color="#00F5A0" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glowR" cx="78%" cy="35%" r="30%">
-      <stop offset="0%" stop-color="#00A3FF" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#00A3FF" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="blurGlow" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="6" result="b"/>
-      <feMerge>
-        <feMergeNode in="b"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="2.5" result="b"/>
-      <feMerge>
-        <feMergeNode in="b"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
-      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#8BD7FF" stroke-opacity="0.06" stroke-width="1"/>
-    </pattern>
-    <mask id="fadeMask">
-      <rect width="1280" height="420" fill="url(#fadeGrad)"/>
-    </mask>
-    <linearGradient id="fadeGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="white" stop-opacity="0.65"/>
-      <stop offset="50%" stop-color="white" stop-opacity="1"/>
-      <stop offset="100%" stop-color="white" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
     </linearGradient>
   </defs>
 
-  <!-- background -->
-  <rect width="1280" height="420" rx="0" fill="url(#bg)"/>
-  <rect width="1280" height="420" fill="url(#glowL)"/>
-  <rect width="1280" height="420" fill="url(#glowR)"/>
-  <rect width="1280" height="420" fill="url(#grid)" mask="url(#fadeMask)"/>
+  <!-- NO background: transparent -->
 
-  <!-- decorative orbital arcs -->
-  <g fill="none" stroke-linecap="round">
-    <circle cx="250" cy="210" r="150" stroke="#00F5A0" stroke-opacity="0.10" stroke-width="1.2"/>
-    <circle cx="250" cy="210" r="118" stroke="#00D9F5" stroke-opacity="0.12" stroke-width="1"/>
-    <path d="M 120 120 A 150 150 0 0 1 380 120" stroke="url(#accent)" stroke-width="2.2" stroke-opacity="0.55">
-      <animateTransform attributeName="transform" type="rotate" from="0 250 210" to="360 250 210" dur="18s" repeatCount="indefinite"/>
-    </path>
-    <path d="M 150 290 A 118 118 0 0 1 350 290" stroke="url(#accent)" stroke-width="1.8" stroke-opacity="0.40">
-      <animateTransform attributeName="transform" type="rotate" from="360 250 210" to="0 250 210" dur="14s" repeatCount="indefinite"/>
-    </path>
-  </g>
+  <!-- ambient glow behind logo -->
+  <ellipse cx="255" cy="210" rx="170" ry="140" fill="url(#holo)" opacity="0.18" filter="url(#softGlow)">
+    <animate attributeName="opacity" values="0.12;0.24;0.12" dur="4s" repeatCount="indefinite"/>
+  </ellipse>
 
-  <!-- floating particles -->
-  <g fill="#7CFFE0">
-    <circle cx="980" cy="90" r="2.5" opacity="0.7">
-      <animate attributeName="cy" values="90;78;90" dur="4s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.7;0.2;0.7" dur="4s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="1080" cy="310" r="2" opacity="0.5">
-      <animate attributeName="cy" values="310;322;310" dur="5s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.5;0.15;0.5" dur="5s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="1140" cy="150" r="1.8" fill="#00A3FF" opacity="0.6">
-      <animate attributeName="cy" values="150;140;150" dur="3.6s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="860" cy="340" r="1.8" fill="#00A3FF" opacity="0.45">
-      <animate attributeName="cy" values="340;330;340" dur="4.5s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="520" cy="70" r="1.5" opacity="0.4">
-      <animate attributeName="cy" values="70;62;70" dur="5.5s" repeatCount="indefinite"/>
-    </circle>
-  </g>
-
-  <!-- left logo mark -->
-  <g transform="translate(130,90)">
-    <!-- outer pulse -->
-    <circle cx="120" cy="120" r="92" fill="none" stroke="url(#accent)" stroke-width="1.8" opacity="0.25">
-      <animate attributeName="r" values="90;96;90" dur="3.6s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.15;0.35;0.15" dur="3.6s" repeatCount="indefinite"/>
-    </circle>
-    <!-- main ring -->
-    <circle cx="120" cy="120" r="74" fill="none" stroke="url(#accent)" stroke-width="3.5" filter="url(#blurGlow)"/>
-    <circle cx="120" cy="120" r="74" fill="#00F5A0" fill-opacity="0.03"/>
-    <!-- inner ring -->
-    <circle cx="120" cy="120" r="50" fill="none" stroke="#7CFFE0" stroke-opacity="0.22" stroke-width="1.2"/>
-
-    <!-- crosshair lines -->
-    <g stroke="#7CFFE0" stroke-width="1" stroke-opacity="0.25">
-      <line x1="120" y1="30" x2="120" y2="210"/>
-      <line x1="30" y1="120" x2="210" y2="120"/>
-    </g>
-
-    <!-- focus ticks -->
-    <g stroke="#7CFFE0" stroke-width="3.5" stroke-linecap="round" filter="url(#blurGlow)">
-      <line x1="120" y1="28" x2="120" y2="50">
-        <animate attributeName="y1" values="26;32;26" dur="2.8s" repeatCount="indefinite"/>
-      </line>
-      <line x1="120" y1="190" x2="120" y2="212">
-        <animate attributeName="y2" values="214;208;214" dur="2.8s" repeatCount="indefinite"/>
-      </line>
-      <line x1="28" y1="120" x2="50" y2="120">
-        <animate attributeName="x1" values="26;32;26" dur="2.8s" repeatCount="indefinite"/>
-      </line>
-      <line x1="190" y1="120" x2="212" y2="120">
-        <animate attributeName="x2" values="214;208;214" dur="2.8s" repeatCount="indefinite"/>
-      </line>
-    </g>
-
-    <!-- brackets -->
-    <g fill="none" stroke="url(#accent)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" filter="url(#blurGlow)">
-      <polyline points="92,86 64,120 92,154"/>
-      <polyline points="148,86 176,120 148,154"/>
-    </g>
-    <!-- slash -->
-    <line x1="132" y1="82" x2="108" y2="158" stroke="#F0FFFA" stroke-width="5.5" stroke-linecap="round" filter="url(#soft)">
-      <animate attributeName="opacity" values="0.85;1;0.85" dur="2.2s" repeatCount="indefinite"/>
-    </line>
-    <!-- center dot -->
-    <circle cx="120" cy="120" r="6" fill="#F0FFFA">
-      <animate attributeName="r" values="5;7;5" dur="2.2s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="120" cy="120" r="14" fill="none" stroke="#7CFFE0" stroke-width="1.6" opacity="0.85">
-      <animate attributeName="r" values="12;17;12" dur="2.2s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.9;0.2;0.9" dur="2.2s" repeatCount="indefinite"/>
-    </circle>
-
-    <!-- orbit dots -->
-    <circle cx="120" cy="28" r="3.5" fill="#00F5A0">
-      <animateTransform attributeName="transform" type="rotate" from="0 120 120" to="360 120 120" dur="8s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="120" cy="212" r="2.8" fill="#00A3FF">
-      <animateTransform attributeName="transform" type="rotate" from="180 120 120" to="540 120 120" dur="8s" repeatCount="indefinite"/>
-    </circle>
-  </g>
-
-  <!-- wordmark -->
-  <g font-family="'Segoe UI', 'Inter', Arial, Helvetica, sans-serif">
-    <text x="470" y="175" font-size="92" font-weight="700" fill="#F3FAFF" letter-spacing="1">Focus</text>
-    <text x="745" y="175" font-size="92" font-weight="700" fill="url(#accent)" letter-spacing="1">Code</text>
-
-    <!-- tagline -->
-    <text x="473" y="228" font-size="24" fill="#9CC3D8" letter-spacing="0.5">Bundled OpenCode CLI for Linux, built to stay in flow.</text>
-
-    <!-- feature pills -->
-    <g font-size="14" font-weight="600" letter-spacing="0.6">
-      <g transform="translate(472,262)">
-        <rect x="0" y="0" rx="16" ry="16" width="118" height="34" fill="#00F5A0" fill-opacity="0.10" stroke="#00F5A0" stroke-opacity="0.45"/>
-        <text x="59" y="22" text-anchor="middle" fill="#8CF7D2">v1.1.0</text>
-      </g>
-      <g transform="translate(602,262)">
-        <rect x="0" y="0" rx="16" ry="16" width="132" height="34" fill="#00D9F5" fill-opacity="0.10" stroke="#00D9F5" stroke-opacity="0.45"/>
-        <text x="66" y="22" text-anchor="middle" fill="#9BEAF6">Linux x86_64</text>
-      </g>
-      <g transform="translate(746,262)">
-        <rect x="0" y="0" rx="16" ry="16" width="128" height="34" fill="#4D8DFF" fill-opacity="0.10" stroke="#4D8DFF" stroke-opacity="0.45"/>
-        <text x="64" y="22" text-anchor="middle" fill="#B7D1FF">Auto-Heal</text>
-      </g>
-      <g transform="translate(886,262)">
-        <rect x="0" y="0" rx="16" ry="16" width="176" height="34" fill="#A78BFA" fill-opacity="0.10" stroke="#A78BFA" stroke-opacity="0.45"/>
-        <text x="88" y="22" text-anchor="middle" fill="#D5C8FF">WARP + Tor Fallback</text>
+  <!-- logo (original OpenCode geometry, retextured) -->
+  <g transform="translate(135,60)">
+    <g clip-path="url(#frameClip)" filter="url(#grain)">
+      <rect x="0" y="0" width="240" height="300" fill="url(#holo)"/>
+      <rect x="0" y="0" width="240" height="300" fill="url(#micro)" opacity="0.55"/>
+      <rect x="0" y="0" width="240" height="300" fill="url(#dots)" opacity="0.35"/>
+      <path d="M0 0H240V300H0V0Z" fill="none" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="6"/>
+      <path d="M60 60H180V240H60V60Z" fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="3"/>
+      <g style="mix-blend-mode:screen" opacity="0.9">
+        <rect x="-260" y="0" width="240" height="300" fill="url(#shine)">
+          <animate attributeName="x" values="-260;260" dur="3.2s" repeatCount="indefinite"/>
+        </rect>
       </g>
     </g>
-
-    <!-- bottom meta -->
-    <text x="474" y="340" font-size="15" fill="#6F93A8" letter-spacing="2">PORTABLE  •  INSTALLER  •  AUTO-RECOVERY  •  OPEN SOURCE READY</text>
+    <g clip-path="url(#innerClip)" filter="url(#grain)">
+      <rect x="60" y="120" width="120" height="120" fill="url(#holo2)"/>
+      <rect x="60" y="120" width="120" height="120" fill="url(#micro)" opacity="0.35"/>
+      <rect x="60" y="120" width="120" height="120" fill="url(#holo)" opacity="0.25"/>
+      <g style="mix-blend-mode:screen" opacity="0.75">
+        <rect x="-260" y="120" width="240" height="120" fill="url(#shine)">
+          <animate attributeName="x" values="-260;260" dur="3.2s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+      <line x1="60" y1="120.5" x2="180" y2="120.5" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2"/>
+    </g>
+    <g filter="url(#glow)" opacity="0.35">
+      <path d="M180 60H60V240H180V60ZM240 300H0V0H240V300Z" fill="none" stroke="url(#holo)" stroke-width="2.5"/>
+    </g>
   </g>
 
-  <!-- bottom accent line -->
-  <rect x="0" y="414" width="1280" height="6" fill="url(#accent)" opacity="0.85"/>
-  <rect x="0" y="0" width="1280" height="2" fill="url(#accent)" opacity="0.25"/>
+  <!-- wordmark / heading -->
+  <g font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif">
+    <text x="470" y="168" font-size="84" font-weight="800" fill="url(#textGrad)" letter-spacing="0.5">FocusCode</text>
+    <text x="472" y="224" font-size="34" font-weight="600" fill="url(#accentText)" letter-spacing="0.5">for Linux</text>
+    <text x="474" y="270" font-size="20" fill="#A9C4D6" letter-spacing="0.4">Bundled OpenCode CLI • auto-heal • /usage-reset • WARP/Tor fallback</text>
 
-  <!-- scan line -->
-  <g opacity="0.18">
-    <rect x="-200" y="0" width="200" height="420" fill="url(#scanGrad)">
-      <animate attributeName="x" values="-200;1480" dur="7s" repeatCount="indefinite"/>
-    </rect>
+    <!-- minimal pills, no background plate -->
+    <g font-size="13" font-weight="700" letter-spacing="0.8">
+      <g transform="translate(474,300)">
+        <rect x="0" y="0" rx="16" ry="16" width="84" height="30" fill="none" stroke="url(#holo)" stroke-width="1.4" opacity="0.95"/>
+        <text x="42" y="20" text-anchor="middle" fill="#DFFFF4">v1.1.0</text>
+      </g>
+      <g transform="translate(570,300)">
+        <rect x="0" y="0" rx="16" ry="16" width="112" height="30" fill="none" stroke="#7CFFE0" stroke-opacity="0.75" stroke-width="1.2"/>
+        <text x="56" y="20" text-anchor="middle" fill="#CFF9FF">x86_64</text>
+      </g>
+      <g transform="translate(694,300)">
+        <rect x="0" y="0" rx="16" ry="16" width="168" height="30" fill="none" stroke="#A78BFA" stroke-opacity="0.75" stroke-width="1.2"/>
+        <text x="84" y="20" text-anchor="middle" fill="#E7DEFF">portable + installer</text>
+      </g>
+    </g>
   </g>
-  <defs>
-    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00F5A0" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#00F5A0" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#00F5A0" stop-opacity="0"/>
-    </linearGradient>
-  </defs>
 </svg>
