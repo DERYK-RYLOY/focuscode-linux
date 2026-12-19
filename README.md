@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="FocusCode" width="280" />
+  <img src="assets/banner.svg" alt="OpenCode" width="220" />
   <h1>FocusCode for Linux</h1>
   <p>Portable OpenCode CLI package for Linux x86_64 — with auto-heal, <code>/usage-reset</code>, and WARP/Tor rotation fallback.</p>
 
