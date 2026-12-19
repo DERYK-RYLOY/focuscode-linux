@@ -8,13 +8,6 @@
       <stop offset="0%" stop-color="#F69E09"/>
       <stop offset="100%" stop-color="#D97706"/>
     </linearGradient>
-    <linearGradient id="shine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="46%" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#FFF7E6" stop-opacity="0.32"/>
-      <stop offset="54%" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
-    </linearGradient>
     <clipPath id="frameClip">
       <path fill-rule="evenodd" clip-rule="evenodd" d="M240 0H0V300H240V0ZM180 60H60V240H180V60Z"/>
     </clipPath>
@@ -22,24 +15,13 @@
       <path d="M180 240H60V120H180V240Z"/>
     </clipPath>
   </defs>
-
   <g clip-path="url(#frameClip)">
     <rect x="0" y="0" width="240" height="300" fill="url(#frame)"/>
     <rect x="0" y="0" width="240" height="110" fill="#BDBEBF" opacity="0.06"/>
-    <g style="mix-blend-mode:screen" opacity="0.55">
-      <rect x="-280" y="0" width="260" height="300" fill="url(#shine)">
-        <animate attributeName="x" values="-280;280" dur="4.8s" repeatCount="indefinite"/>
-      </rect>
-    </g>
   </g>
   <g clip-path="url(#innerClip)">
     <rect x="60" y="120" width="120" height="120" fill="url(#inner)"/>
     <rect x="60" y="120" width="120" height="28" fill="#FFFFFF" opacity="0.10"/>
-    <g style="mix-blend-mode:screen" opacity="0.35">
-      <rect x="-280" y="120" width="260" height="120" fill="url(#shine)">
-        <animate attributeName="x" values="-280;280" dur="4.8s" repeatCount="indefinite"/>
-      </rect>
-    </g>
   </g>
-  <path d="M60.75 60.75H179.25V239.25H60.75V60.75Z" fill="none" stroke="#BDBEBF" stroke-opacity="0.20" stroke-width="1.5"/>
+  <path d="M60.75 60.75H179.25V239.25H60.75V60.75Z" fill="none" stroke="#BDBEBF" stroke-opacity="0.18" stroke-width="1.5"/>
 </svg>
